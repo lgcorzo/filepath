@@ -2,7 +2,7 @@
 
 ## 1. Upstream Origin
 - **Upstream Repository:** [minio/filepath](https://github.com/minio/filepath)
-- **License:** MIT (preserved in `LICENSE`)
+- **License:** No upstream LICENSE file present. The upstream author retains all rights; no license grant is claimed by this fork.
 - **Original Copyright & Attribution:** All upstream copyright notices and contributor attributions remain intact.
 
 ## 2. Purpose of the `@lgcorzo` Maintained Fork
