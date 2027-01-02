@@ -13,7 +13,7 @@ Maintained fork of [minio/filepath](https://github.com/minio/filepath). It appli
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Provides lexical flat-key filesystem traversal optimized for S3 prefix walking and bucket synchronization in the Dark Gravity storage layer.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Provides lexical flat-key filesystem traversal optimized for S3 prefix walking and bucket synchronization in the Dark Gravity storage layer.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
